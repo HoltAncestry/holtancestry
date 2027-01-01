@@ -802,3 +802,117 @@ div[style*="overflow-x:auto"] {
   font-size: 1.1rem;
   font-weight: bold;
 }
+
+/* ==========================================================================
+   Holt family and occupation badges for adding badges to individual pages
+   ========================================================================== */
+
+
+.holt-branch-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 20px;
+}
+
+.holt-branch-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid currentColor;
+  background: #f7f7f7;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.holt-branch-badge:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+.holt-branch-stubley {
+  color: #39744c;
+}
+
+.holt-branch-gristlehurst {
+  color: #8b6928;
+}
+
+.holt-branch-castleton {
+  color: #315c46;
+}
+
+.holt-branch-aston {
+  color: #704b86;
+}
+
+.holt-branch-ashworth {
+  color: #687c42;
+}
+
+.holt-branch-redgrave {
+  color: #8a4052;
+}
+
+.holt-branch-stubbylee {
+  color: #367e80;
+}
+
+.holt-branch-banking {
+  color: #3970a0;
+}
+
+.holt-branch-brewing {
+  color: #956019;
+}
+
+.holt-branch-maritime {
+  color: #397b98;
+}
+
+.holt-branch-gentry {
+  color: #506477;
+}
+
+.holt-branch-law {
+  color: #294b70;
+}
+
+.holt-branch-industry {
+  color: #555555;
+}
+
+.holt-branch-clergy {
+  color: #805477;
+}
+
+.holt-branch-scholarship {
+  color: #555ba0;
+}
+
+.holt-branch-military {
+  color: #a34d48;
+}
+
+.holt-branch-parliament {
+  color: #385d9a;
+}
+
+.holt-branch-migration {
+  color: #348c90;
+}
+
+.holt-branch-unconfirmed {
+  color: #666666;
+}
+
+@media (prefers-color-scheme: dark) {
+  .holt-branch-badge {
+    background: #292929;
+    color: #f2f2f2;
+  }
+}
