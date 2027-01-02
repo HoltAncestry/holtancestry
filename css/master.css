@@ -807,112 +807,121 @@ div[style*="overflow-x:auto"] {
    Holt family and occupation badges for adding badges to individual pages
    ========================================================================== */
 
+/* ============================================
+   HOLT ANCESTRY
+   FAMILY AND HISTORICAL ROLE BADGES
+   ============================================ */
 
 .holt-branch-badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 12px 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0 18px;
 }
+
+/* Main badge appearance */
 
 .holt-branch-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 6px 12px;
-  border-radius: 20px;
-  border: 1px solid currentColor;
-  background: #f7f7f7;
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-  line-height: 1.4;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 5px 11px;
+
+    background: #f4eee2;
+    border: 1px solid #c7b393;
+    border-radius: 5px;
+
+    color: #6b5339;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 13px;
+    font-weight: normal;
+    line-height: 1.5;
+
+    text-decoration: none;
+
+    box-shadow: 0 1px 2px rgba(70, 50, 30, 0.07);
 }
 
-.holt-branch-badge:focus-visible {
-  outline: 3px solid #2563eb;
-  outline-offset: 3px;
+/* Links retain the same colour */
+
+a.holt-branch-badge,
+a.holt-branch-badge:visited {
+    color: #6b5339;
+    text-decoration: none;
 }
 
-.holt-branch-stubley {
-  color: #39744c;
+/* Hover */
+
+a.holt-branch-badge:hover {
+    background: #e9ddc9;
+    border-color: #aa906c;
+    color: #513b26;
+    text-decoration: none;
 }
 
-.holt-branch-gristlehurst {
-  color: #8b6928;
+/* Keyboard accessibility */
+
+a.holt-branch-badge:focus-visible {
+    outline: 2px solid #806544;
+    outline-offset: 3px;
 }
 
-.holt-branch-castleton {
-  color: #315c46;
+/* Icon */
+
+.holt-branch-icon {
+    display: inline-block;
+    font-size: 16px;
+    line-height: 1;
 }
 
-.holt-branch-aston {
-  color: #704b86;
+/* Family badge */
+
+.holt-branch-family {
+    background: #f4eee2;
+    border-color: #c7b393;
+    color: #6b5339;
 }
 
-.holt-branch-ashworth {
-  color: #687c42;
+/* Occupation badge */
+
+.holt-branch-role {
+    background: #f8f5ee;
+    border-color: #d8c9b0;
+    color: #6b5339;
 }
 
-.holt-branch-redgrave {
-  color: #8a4052;
-}
-
-.holt-branch-stubbylee {
-  color: #367e80;
-}
-
-.holt-branch-banking {
-  color: #3970a0;
-}
-
-.holt-branch-brewing {
-  color: #956019;
-}
-
-.holt-branch-maritime {
-  color: #397b98;
-}
-
-.holt-branch-gentry {
-  color: #506477;
-}
-
-.holt-branch-law {
-  color: #294b70;
-}
-
-.holt-branch-industry {
-  color: #555555;
-}
-
-.holt-branch-clergy {
-  color: #805477;
-}
-
-.holt-branch-scholarship {
-  color: #555ba0;
-}
-
-.holt-branch-military {
-  color: #a34d48;
-}
-
-.holt-branch-parliament {
-  color: #385d9a;
-}
-
-.holt-branch-migration {
-  color: #348c90;
-}
+/* Unconfirmed connections */
 
 .holt-branch-unconfirmed {
-  color: #666666;
+    background: #f3f0ea;
+    border-color: #c9c3b8;
+    color: #625a50;
 }
 
-@media (prefers-color-scheme: dark) {
-  .holt-branch-badge {
-    background: #292929;
-    color: #f2f2f2;
-  }
+/* Smaller badges for lists */
+
+.holt-branch-small {
+    font-size: 12px;
+    padding: 3px 9px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .holt-branch-badges {
+        gap: 6px;
+    }
+
+    .holt-branch-badge {
+        font-size: 12px;
+        padding: 4px 9px;
+    }
+
+    .holt-branch-icon {
+        font-size: 14px;
+    }
 }
