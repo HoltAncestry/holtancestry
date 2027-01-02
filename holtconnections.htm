@@ -74,296 +74,616 @@
 </nav> 
 
   
-
- 
-
 <section id="holt-connections">
 
 <style>
+
+/* =========================================
+   HOLT ANCESTRY - FAMILY CONNECTIONS INDEX
+   Traditional parchment styling
+   Scoped to this page only
+   ========================================= */
+
 #holt-connections {
-  max-width: 1100px;
-  margin: 30px auto;
-  padding: 20px;
-  font-family: inherit;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 15px 20px;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #6b5339;
 }
+
+/* Headings */
 
 #holt-connections h2 {
-  margin-bottom: 12px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    font-weight: normal;
+    color: #6b5339;
+    margin: 35px 0 15px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid #c7b393;
 }
+
+/* Introduction */
 
 #holt-connections .hc-intro {
-  margin-bottom: 25px;
-  line-height: 1.7;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #6b5339;
+    margin-bottom: 28px;
 }
+
+/* Grid */
 
 #holt-connections .hc-grid {
-  display: grid;
-  grid-template-columns:
-    repeat(auto-fit, minmax(220px, 1fr));
-  gap: 15px;
-  margin-bottom: 30px;
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 20px 0 35px;
 }
+
+/* Traditional family panels */
 
 #holt-connections .hc-card {
-  background: #faf9f6;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  padding: 18px;
-  text-align: center;
-  border-top: 5px solid var(--badge-colour);
+    background: #f4eee2;
+    border: 1px solid #c7b393;
+    border-radius: 0;
+
+    padding: 20px 18px;
+    text-align: center;
+
+    color: #6b5339;
+
+    box-shadow: none;
 }
+
+/* Slightly lighter occupation panels */
+
+#holt-connections .hc-card.hc-role {
+    background: #f8f5ee;
+}
+
+/* Icons */
 
 #holt-connections .hc-icon {
-  display: block;
-  font-size: 30px;
-  margin-bottom: 8px;
+    display: block;
+    font-size: 27px;
+    line-height: 1.2;
+    margin-bottom: 10px;
 }
+
+/* Family or occupation name */
 
 #holt-connections .hc-name {
-  font-size: 19px;
-  font-weight: bold;
-  margin-bottom: 8px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    font-weight: normal;
+    color: #6b5339;
+
+    margin: 0 0 12px;
+    padding-bottom: 10px;
+
+    border-bottom: 1px solid #d8c9b0;
 }
+
+/* Descriptions */
 
 #holt-connections .hc-description {
-  font-size: 14px;
-  line-height: 1.5;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #6b5339;
+    margin: 0 0 14px;
 }
 
-#holt-connections .hc-card a {
-  color: #24517a;
-  text-decoration: underline;
+/* Links */
+
+#holt-connections .hc-card a,
+#holt-connections .hc-card a:visited {
+    display: inline-block;
+
+    color: #6b5339;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
+
+#holt-connections .hc-card a:hover {
+    color: #49341f;
+}
+
+/* Keyboard navigation */
+
+#holt-connections a:focus-visible {
+    outline: 2px solid #806544;
+    outline-offset: 4px;
+}
+
+/* Information note */
 
 #holt-connections .hc-note {
-  background: #f1f3f4;
-  border-left: 4px solid #777;
-  padding: 15px;
-  margin-top: 20px;
-  line-height: 1.6;
+    background: #f4eee2;
+    border: 1px solid #c7b393;
+    border-left: 3px solid #aa906c;
+
+    padding: 18px 22px;
+    margin: 30px 0;
+
+    color: #6b5339;
+    font-size: 14px;
+    line-height: 1.8;
 }
 
-@media (prefers-color-scheme: dark) {
-  #holt-connections .hc-card {
-    background: #252525;
-    color: #f2f2f2;
-    border-color: #555;
-    border-top-color: var(--badge-colour);
-  }
+/* Mobile layout */
 
-  #holt-connections .hc-card a {
-    color: #a9d4ff;
-  }
+@media (max-width: 600px) {
 
-  #holt-connections .hc-note {
-    background: #303030;
-    color: #f2f2f2;
-  }
+    #holt-connections {
+        padding: 10px;
+        margin: 15px auto;
+    }
+
+    #holt-connections h2 {
+        font-size: 21px;
+    }
+
+    #holt-connections .hc-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    #holt-connections .hc-card {
+        padding: 16px;
+    }
+
+    #holt-connections .hc-icon {
+        font-size: 25px;
+    }
 }
+
 </style>
 
-<h2>Holt Family and Historical Connections</h2>
 
 <p class="hc-intro">
 The Holt and Holte surname appears across several
 distinct families, estates and professions.
-These badges help identify documented family
-associations and the occupations or public roles
-of individuals featured on HoltAncestry.
+
+These identifiers help visitors recognise
+documented family associations and understand
+the occupations and public roles of individuals
+featured throughout HoltAncestry.
+
+Family and estate connections are distinguished
+from professional activities so that a shared
+surname or occupation is not mistaken for
+evidence of a genealogical relationship.
 </p>
 
-<h2>Families and Estates</h2>
+
+<h2>Families and Historic Estates</h2>
 
 <div class="hc-grid">
 
-<div class="hc-card" style="--badge-colour:#39744c">
-  <span class="hc-icon">🏰</span>
-  <div class="hc-name">Stubley</div>
-  <p class="hc-description">
-    Lancashire Holt family associated with
-    Stubley Hall near Rochdale.
-  </p>
-  <a href="stubley.htm">Explore Stubley</a>
-</div>
 
-<div class="hc-card" style="--badge-colour:#a78238">
-  <span class="hc-icon">🌳</span>
-  <div class="hc-name">Gristlehurst</div>
-  <p class="hc-description">
-    Lancashire gentry associated with
-    Gristlehurst Hall.
-  </p>
-  <a href="sirthomasgristlehurst.htm">
-    Explore Gristlehurst
-  </a>
-</div>
+<!-- STUBLEY -->
 
-<div class="hc-card" style="--badge-colour:#315c46">
-  <span class="hc-icon">♜</span>
-  <div class="hc-name">Castleton</div>
-  <p class="hc-description">
-    Holt family associated with Castleton
-    and its historic estates.
-  </p>
-  <a href="rochdale.htm">Explore Castleton</a>
-</div>
+<div class="hc-card">
 
-<div class="hc-card" style="--badge-colour:#704b86">
-  <span class="hc-icon">🏛️</span>
-  <div class="hc-name">Aston</div>
-  <p class="hc-description">
-    Warwickshire Holte family associated
-    with Aston Hall and the baronetcy.
-  </p>
-  <a href="aston.htm">Explore Aston</a>
-</div>
+    <span class="hc-icon">🏰</span>
 
-<div class="hc-card" style="--badge-colour:#687c42">
-  <span class="hc-icon">🏡</span>
-  <div class="hc-name">Ashworth</div>
-  <p class="hc-description">
-    Lancashire Holt family associated
-    with Ashworth Hall.
-  </p>
-  <a href="rochdale.htm">Explore Ashworth</a>
-</div>
+    <div class="hc-name">Stubley</div>
 
-<div class="hc-card" style="--badge-colour:#8a4052">
-  <span class="hc-icon">⚜</span>
-  <div class="hc-name">Redgrave</div>
-  <p class="hc-description">
-    Suffolk Holt family associated with
-    Redgrave Hall.
-  </p>
-  <a href="biographical.htm">Explore Redgrave</a>
-</div>
+    <p class="hc-description">
+        The Lancashire Holt family associated
+        with Stubley Old Hall near Littleborough
+        and the wider Rochdale district.
+    </p>
 
-<div class="hc-card" style="--badge-colour:#367e80">
-  <span class="hc-icon">🏠</span>
-  <div class="hc-name">Stubbylee</div>
-  <p class="hc-description">
-    Holt family associated with
-    Stubbylee Hall, Bacup.
-  </p>
-  <a href="stubbylee.htm">Explore Stubbylee</a>
-</div>
+    <a href="stubley.htm">
+        Explore Stubley Hall
+    </a>
 
 </div>
+
+
+<!-- GRISTLEHURST -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">🌳</span>
+
+    <div class="hc-name">Gristlehurst</div>
+
+    <p class="hc-description">
+        A prominent Lancashire gentry family
+        associated with Gristlehurst Hall
+        near Heywood and Bury.
+    </p>
+
+    <a href="griztlehurst.htm">
+        Explore Gristlehurst Hall
+    </a>
+
+</div>
+
+
+<!-- CASTLETON -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">♜</span>
+
+    <div class="hc-name">Castleton</div>
+
+    <p class="hc-description">
+        The Holt family associated with
+        Castleton Hall and its historic
+        estates in the parish of Rochdale.
+    </p>
+
+    <a href="castleton.htm">
+        Explore Castleton Hall
+    </a>
+
+</div>
+
+
+<!-- ASTON -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">🏛️</span>
+
+    <div class="hc-name">Aston</div>
+
+    <p class="hc-description">
+        The Warwickshire Holte family
+        associated with Aston Hall,
+        Duddeston and the Holte baronetcy.
+    </p>
+
+    <a href="aston.htm">
+        Explore Aston Hall
+    </a>
+
+</div>
+
+
+<!-- ASHWORTH -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">🏡</span>
+
+    <div class="hc-name">Ashworth</div>
+
+    <p class="hc-description">
+        The Lancashire Holt family associated
+        with Ashworth Hall and the historic
+        manor of Ashworth.
+    </p>
+
+    <a href="ashworth.htm">
+        Explore Ashworth Hall
+    </a>
+
+</div>
+
+
+<!-- REDGRAVE -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">⚜</span>
+
+    <div class="hc-name">Redgrave</div>
+
+    <p class="hc-description">
+        The Suffolk Holt family associated
+        with Redgrave Hall, including
+        Sir John Holt, Lord Chief Justice.
+    </p>
+
+    <a href="redgrave.htm">
+        Explore Redgrave Hall
+    </a>
+
+</div>
+
+
+<!-- STUBBYLEE -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">🏠</span>
+
+    <div class="hc-name">Stubbylee</div>
+
+    <p class="hc-description">
+        The Holt family associated with
+        Stubbylee Hall at Bacup,
+        including James Maden Holt.
+    </p>
+
+    <a href="stubbylee.htm">
+        Explore Stubbylee Hall
+    </a>
+
+</div>
+
+
+<!-- CHEETHAM -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">🍺</span>
+
+    <div class="hc-name">Cheetham</div>
+
+    <p class="hc-description">
+        The Manchester brewing family
+        associated with Joseph Holt's Brewery,
+        civic leadership and the
+        Cheetham baronetcy.
+    </p>
+
+    <a href="siredward.htm">
+        Explore the Brewing Family
+    </a>
+
+</div>
+
+
+<!-- VESEY HOLT -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">🏦</span>
+
+    <div class="hc-name">Vesey-Holt</div>
+
+    <p class="hc-description">
+        The family associated with
+        Mount Mascal, Orleton Hall,
+        banking and military service.
+    </p>
+
+    <a href="veseyholt.htm">
+        Explore the Vesey-Holt Family
+    </a>
+
+</div>
+
+
+<!-- LIVERPOOL -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">⚓</span>
+
+    <div class="hc-name">Liverpool</div>
+
+    <p class="hc-description">
+        Holt families associated with
+        Liverpool's maritime trade,
+        shipping enterprises and
+        commercial development.
+    </p>
+
+    <a href="georgeholtliverpool.htm">
+        Explore the Liverpool Holts
+    </a>
+
+</div>
+
+
+<!-- WHITBY -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">⚓</span>
+
+    <div class="hc-name">Whitby</div>
+
+    <p class="hc-description">
+        Holt families associated with
+        Whitby, shipbuilding,
+        maritime enterprise and banking.
+    </p>
+
+    <a href="josephholtwhitby.htm">
+        Explore the Whitby Holts
+    </a>
+
+</div>
+
+
+<!-- UNCONFIRMED -->
+
+<div class="hc-card">
+
+    <span class="hc-icon">◇</span>
+
+    <div class="hc-name">Unconfirmed</div>
+
+    <p class="hc-description">
+        Historical individuals bearing
+        the Holt or Holte surname whose
+        connection to an established
+        family branch has not been proven.
+    </p>
+
+</div>
+
+</div>
+
+
 
 <h2>Occupations and Historical Roles</h2>
 
 <div class="hc-grid">
 
-<div class="hc-card" style="--badge-colour:#506477">
-  <span class="hc-icon">🛡️</span>
-  <div class="hc-name">Gentry</div>
-  <p class="hc-description">
-    Landowners, knights and hereditary titles.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">🛡️</span>
+    <div class="hc-name">Gentry</div>
+    <p class="hc-description">
+        Landowners, knights, estate holders
+        and hereditary titles.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#294b70">
-  <span class="hc-icon">⚖️</span>
-  <div class="hc-name">Law</div>
-  <p class="hc-description">
-    Judges, barristers and legal officials.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">⚖️</span>
+    <div class="hc-name">Law</div>
+    <p class="hc-description">
+        Judges, barristers, legal officials
+        and members of the judiciary.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#3970a0">
-  <span class="hc-icon">🏦</span>
-  <div class="hc-name">Banking</div>
-  <p class="hc-description">
-    Banking and financial services.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">🏦</span>
+    <div class="hc-name">Banking</div>
+    <p class="hc-description">
+        Banking, finance and
+        financial institutions.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#b47b25">
-  <span class="hc-icon">🍺</span>
-  <div class="hc-name">Brewing</div>
-  <p class="hc-description">
-    Brewers and brewery owners.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">🍺</span>
+    <div class="hc-name">Brewing</div>
+    <p class="hc-description">
+        Brewers, brewery owners
+        and the brewing industry.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#397b98">
-  <span class="hc-icon">⚓</span>
-  <div class="hc-name">Maritime</div>
-  <p class="hc-description">
-    Shipping, shipbuilding and overseas trade.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">⚓</span>
+    <div class="hc-name">Maritime</div>
+    <p class="hc-description">
+        Shipping, shipbuilding,
+        maritime commerce and overseas trade.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#555555">
-  <span class="hc-icon">🏭</span>
-  <div class="hc-name">Industry</div>
-  <p class="hc-description">
-    Manufacturing and industrial enterprise.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">🏭</span>
+    <div class="hc-name">Industry</div>
+    <p class="hc-description">
+        Manufacturing, textiles,
+        engineering and industrial enterprise.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#805477">
-  <span class="hc-icon">⛪</span>
-  <div class="hc-name">Clergy</div>
-  <p class="hc-description">
-    Religious and ecclesiastical figures.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">⛪</span>
+    <div class="hc-name">Clergy</div>
+    <p class="hc-description">
+        Religious figures, clergy
+        and ecclesiastical service.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#555ba0">
-  <span class="hc-icon">📚</span>
-  <div class="hc-name">Scholarship</div>
-  <p class="hc-description">
-    Historians, academics and educators.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">📚</span>
+    <div class="hc-name">Scholarship</div>
+    <p class="hc-description">
+        Historians, academics,
+        educators and literary figures.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#a34d48">
-  <span class="hc-icon">⚔️</span>
-  <div class="hc-name">Military</div>
-  <p class="hc-description">
-    Military service and defence.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">⚔️</span>
+    <div class="hc-name">Military</div>
+    <p class="hc-description">
+        Military service, defence
+        and the armed forces.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#385d9a">
-  <span class="hc-icon">🏛</span>
-  <div class="hc-name">Parliament</div>
-  <p class="hc-description">
-    Members of Parliament.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">🏛</span>
+    <div class="hc-name">Parliament</div>
+    <p class="hc-description">
+        Members of Parliament
+        and parliamentary service.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#348c90">
-  <span class="hc-icon">🌍</span>
-  <div class="hc-name">Migration</div>
-  <p class="hc-description">
-    Overseas migration and settlement.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">🌍</span>
+    <div class="hc-name">Migration</div>
+    <p class="hc-description">
+        Overseas migration,
+        settlement and family dispersal.
+    </p>
 </div>
 
-<div class="hc-card" style="--badge-colour:#858585">
-  <span class="hc-icon">◇</span>
-  <div class="hc-name">Unconfirmed</div>
-  <p class="hc-description">
-    Family branch not established.
-  </p>
+
+<div class="hc-card hc-role">
+    <span class="hc-icon">♡</span>
+    <div class="hc-name">Philanthropy</div>
+    <p class="hc-description">
+        Charitable work, educational
+        benefaction and social welfare.
+    </p>
 </div>
 
+
 </div>
+
+
 
 <div class="hc-note">
-<strong>About these identifiers:</strong>
-Family badges identify documented associations
-with particular estates or family branches.
-Occupation badges describe historical activities
-and do not establish genealogical relationships.
-The symbols are modern navigational identifiers,
-not historical coats of arms.
+
+<strong>Understanding the family identifiers</strong>
+
+<p>
+Family and estate identifiers indicate documented
+associations with particular Holt or Holte families,
+properties or historical locations.
+</p>
+
+<p>
+Occupation identifiers describe an individual's
+professional activities, public responsibilities
+or contribution to society.
+</p>
+
+<p>
+The presence of the same surname, occupation
+or geographical association does not establish
+a genealogical relationship.
+Where documentary evidence is insufficient,
+the connection is identified as unconfirmed.
+</p>
+
+<p>
+The symbols are modern navigational identifiers
+and should not be interpreted as historical
+coats of arms.
+</p>
+
 </div>
 
 </section>
-
 
 
 
